@@ -108,11 +108,11 @@ export function SelectedWork() {
           </div>
         </Reveal>
 
-        {/* Elastic Expanding Image Cards Carousel (Height Increased to 600px, Zero Internal Scrollbars, Light/Dark Adaptive) */}
+        {/* Elastic Expanding Image Cards Carousel (Height Increased to 640px, Zero Internal Scrollbars, Light/Dark Adaptive) */}
         <div
           className="window-mockup"
           style={{
-            height: 600,
+            height: 640,
             display: "flex",
             flexDirection: "column",
             overflow: "hidden",
@@ -171,7 +171,6 @@ export function SelectedWork() {
           >
             {productionWork.map((project, idx) => {
               const isExpanded = idx === activeIdx;
-              const Icon = ICONS[idx] || FileSearch;
 
               return (
                 <div
@@ -189,7 +188,7 @@ export function SelectedWork() {
                     background: isExpanded ? "var(--surface-from)" : "var(--surface-to)",
                   }}
                 >
-                  {/* Collapsed State: Crisp Opaque Architectural Tab (No Leaking Text or Ghost Lines) */}
+                  {/* Collapsed State: Crisp Opaque Architectural Tab (Clean Vertical Typography, No Icon Clutter) */}
                   {!isExpanded && (
                     <div
                       style={{
@@ -201,7 +200,7 @@ export function SelectedWork() {
                         flexDirection: "column",
                         alignItems: "center",
                         justifyContent: "space-between",
-                        padding: "26px 8px",
+                        padding: "32px 8px",
                         userSelect: "none",
                         background: "var(--surface-to)",
                         overflow: "hidden",
@@ -212,22 +211,6 @@ export function SelectedWork() {
                     >
                       <div className="font-mono" style={{ fontSize: 12, fontWeight: 700, color: t.inkDim }}>
                         0{idx + 1}
-                      </div>
-
-                      <div
-                        style={{
-                          width: 38,
-                          height: 38,
-                          borderRadius: 4,
-                          background: "var(--surface-from)",
-                          border: "1px solid var(--surface-border-strong)",
-                          display: "flex",
-                          alignItems: "center",
-                          justifyContent: "center",
-                          color: t.cobalt,
-                        }}
-                      >
-                        <Icon size={18} />
                       </div>
 
                       <div
@@ -264,7 +247,7 @@ export function SelectedWork() {
                         position: "relative",
                         zIndex: 2,
                         height: "100%",
-                        padding: "30px 42px",
+                        padding: "24px 34px",
                         display: "flex",
                         flexDirection: "column",
                         justifyContent: "space-between",
@@ -293,10 +276,10 @@ export function SelectedWork() {
                           </span>
                         </div>
 
-                        <h3 className="font-display" style={{ fontSize: 26, fontWeight: 700, color: t.ink, margin: "0 0 6px" }}>
+                        <h3 className="font-display" style={{ fontSize: 25, fontWeight: 700, color: t.ink, margin: "0 0 4px" }}>
                           {project.title}
                         </h3>
-                        <p style={{ fontSize: 15, color: t.inkMuted, margin: "0 0 22px", lineHeight: 1.5 }}>
+                        <p style={{ fontSize: 14.5, color: t.inkMuted, margin: "0 0 16px", lineHeight: 1.5 }}>
                           {project.tagline}
                         </p>
 
@@ -305,27 +288,27 @@ export function SelectedWork() {
                           style={{
                             display: "grid",
                             gridTemplateColumns: "1.3fr 0.9fr",
-                            gap: 32,
+                            gap: 22,
                             alignItems: "start",
                           }}
                           className="proj-grid"
                         >
                           {/* Left Column: Problem & Solution */}
-                          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-                            <div style={{ borderLeft: `3px solid ${t.coral}`, paddingLeft: 16, background: "var(--surface-to)", padding: "12px 16px", borderRadius: 4 }}>
+                          <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+                            <div style={{ borderLeft: `3px solid ${t.coral}`, background: "var(--surface-to)", padding: "10px 14px", borderRadius: 4 }}>
                               <div className="font-mono" style={{ fontSize: 10.5, color: t.coral, textTransform: "uppercase", letterSpacing: "0.1em", fontWeight: 700 }}>
                                 Problem Statement
                               </div>
-                              <div style={{ fontSize: 13.5, lineHeight: 1.55, color: t.inkSoft, marginTop: 4 }}>
+                              <div style={{ fontSize: 13, lineHeight: 1.5, color: t.inkSoft, marginTop: 4 }}>
                                 {project.problem}
                               </div>
                             </div>
 
-                            <div style={{ borderLeft: `3px solid ${t.cobalt}`, paddingLeft: 16, background: "var(--surface-to)", padding: "12px 16px", borderRadius: 4 }}>
+                            <div style={{ borderLeft: `3px solid ${t.cobalt}`, background: "var(--surface-to)", padding: "10px 14px", borderRadius: 4 }}>
                               <div className="font-mono" style={{ fontSize: 10.5, color: t.cobalt, textTransform: "uppercase", letterSpacing: "0.1em", fontWeight: 700 }}>
                                 Architectural Solution
                               </div>
-                              <div style={{ fontSize: 13.5, lineHeight: 1.55, color: t.inkSoft, marginTop: 4 }}>
+                              <div style={{ fontSize: 13, lineHeight: 1.5, color: t.inkSoft, marginTop: 4 }}>
                                 {project.approach}
                               </div>
                             </div>
@@ -337,33 +320,33 @@ export function SelectedWork() {
                               background: "var(--surface-to)",
                               border: "1px solid var(--surface-border)",
                               borderRadius: 4,
-                              padding: "18px 20px",
+                              padding: "14px 18px",
                             }}
                           >
-                            <div className="font-mono" style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.12em", color: t.ink, marginBottom: 12 }}>
+                            <div className="font-mono" style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.12em", color: t.ink, marginBottom: 10 }}>
                               System Verification
                             </div>
-                            <div style={{ display: "flex", flexDirection: "column", gap: 9, marginBottom: 16 }}>
-                              <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: t.inkSoft }}>
-                                <CheckCircle2 size={14} color={t.success} style={{ flexShrink: 0 }} />
+                            <div style={{ display: "flex", flexDirection: "column", gap: 7, marginBottom: 14 }}>
+                              <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12, color: t.inkSoft }}>
+                                <CheckCircle2 size={13} color={t.success} style={{ flexShrink: 0 }} />
                                 <span>10L+ Document Embeddings</span>
                               </div>
-                              <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: t.inkSoft }}>
-                                <CheckCircle2 size={14} color={t.success} style={{ flexShrink: 0 }} />
+                              <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12, color: t.inkSoft }}>
+                                <CheckCircle2 size={13} color={t.success} style={{ flexShrink: 0 }} />
                                 <span>Sub-Second Citation Grounding</span>
                               </div>
-                              <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: t.success }}>
-                                <CheckCircle2 size={14} color={t.success} style={{ flexShrink: 0 }} />
+                              <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12, color: t.success }}>
+                                <CheckCircle2 size={13} color={t.success} style={{ flexShrink: 0 }} />
                                 <span>Zero Production Regressions</span>
                               </div>
                             </div>
 
-                            <div className="font-mono" style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.12em", color: t.ink, marginBottom: 10 }}>
+                            <div className="font-mono" style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.12em", color: t.ink, marginBottom: 8 }}>
                               Applied Stack
                             </div>
                             <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
                               {project.tech.map((tool) => (
-                                <span key={tool} className="chip" style={{ fontSize: 11, padding: "3px 9px" }}>
+                                <span key={tool} className="chip" style={{ fontSize: 10.5, padding: "2px 8px" }}>
                                   {tool}
                                 </span>
                               ))}
@@ -378,37 +361,37 @@ export function SelectedWork() {
                           background: "var(--surface-to)",
                           border: "1px solid var(--surface-border)",
                           borderRadius: 4,
-                          padding: "12px 18px",
-                          marginTop: 16,
-                          marginBottom: 12,
+                          padding: "9px 15px",
+                          marginTop: 12,
+                          marginBottom: 10,
                         }}
                       >
                         <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
                           <span className="font-mono" style={{ fontSize: 10.5, fontWeight: 700, color: t.cobalt, textTransform: "uppercase", letterSpacing: "0.1em" }}>
                             Execution Pipeline:
                           </span>
-                          <span className="font-mono" style={{ fontSize: 11.5, color: t.ink, fontWeight: 500 }}>
+                          <span className="font-mono" style={{ fontSize: 11, color: t.ink, fontWeight: 500 }}>
                             {WORKFLOWS[idx]}
                           </span>
                         </div>
                       </div>
 
-                      {/* Bottom Footer Row */}
+                      {/* Bottom Footer Row (Completely Unclipped) */}
                       <div
                         style={{
                           display: "flex",
                           alignItems: "center",
                           justifyContent: "space-between",
-                          paddingTop: 12,
+                          paddingTop: 10,
                           borderTop: "1px solid var(--line)",
-                          fontSize: 12.5,
+                          fontSize: 12,
                           color: t.inkMuted,
                         }}
                       >
                         <div>
                           <strong style={{ color: t.ink }}>Production Impact:</strong> {project.outcome}
                         </div>
-                        <span className="font-mono" style={{ fontSize: 11, color: t.cobalt, fontWeight: 600 }}>
+                        <span className="font-mono" style={{ fontSize: 10.5, color: t.cobalt, fontWeight: 600 }}>
                           Cognizant Production Platform
                         </span>
                       </div>

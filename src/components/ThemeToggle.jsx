@@ -6,6 +6,7 @@ import { useThemeToggle } from "../lib/useThemeToggle.js";
 export function ThemeToggle({ compact = false }) {
   const [theme, toggle] = useThemeToggle();
   const isDark = theme === "dark";
+
   return (
     <button
       type="button"
@@ -14,16 +15,47 @@ export function ThemeToggle({ compact = false }) {
       aria-pressed={isDark}
       title={isDark ? "Switch to light mode" : "Switch to dark mode"}
       style={{
-        width: compact ? 38 : 36, height: compact ? 38 : 36, borderRadius: 10,
-        display: "flex", alignItems: "center", justifyContent: "center",
-        background: "var(--chip-bg)", border: "1px solid var(--chip-border)",
-        color: t.inkMuted, cursor: "pointer", flexShrink: 0,
-        transition: "transform 0.2s ease, color 0.2s ease, background 0.2s ease",
+        width: compact ? 36 : 34,
+        height: compact ? 36 : 34,
+        borderRadius: 4,
+        display: "inline-flex",
+        alignItems: "center",
+        justifyContent: "center",
+        background: "var(--surface-from)",
+        border: "1px solid var(--surface-border-strong)",
+        color: t.inkMuted,
+        cursor: "pointer",
+        flexShrink: 0,
+        position: "relative",
+        overflow: "hidden",
+        transition: "all 0.18s cubic-bezier(0.16, 1, 0.3, 1)",
       }}
-      onMouseEnter={e => { e.currentTarget.style.color = t.ink; e.currentTarget.style.transform = "rotate(-8deg)"; }}
-      onMouseLeave={e => { e.currentTarget.style.color = t.inkMuted; e.currentTarget.style.transform = "rotate(0deg)"; }}
+      onMouseEnter={(e) => {
+        e.currentTarget.style.color = t.ink;
+        e.currentTarget.style.borderColor = t.ink;
+        e.currentTarget.style.background = "var(--surface-to)";
+      }}
+      onMouseLeave={(e) => {
+        e.currentTarget.style.color = t.inkMuted;
+        e.currentTarget.style.borderColor = "var(--surface-border-strong)";
+        e.currentTarget.style.background = "var(--surface-from)";
+      }}
     >
-      {isDark ? <Sun size={16} strokeWidth={2.1} /> : <Moon size={16} strokeWidth={2.1} />}
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          transition: "transform 0.25s cubic-bezier(0.16, 1, 0.3, 1)",
+          transform: isDark ? "scale(1)" : "scale(1.02)",
+        }}
+      >
+        {isDark ? (
+          <Sun size={15} strokeWidth={2} />
+        ) : (
+          <Moon size={15} strokeWidth={2} />
+        )}
+      </div>
     </button>
   );
 }

@@ -1,180 +1,230 @@
-import React, { useState } from "react";
-import { Cpu, BrainCircuit, ShieldCheck, Zap, Server, Layers, Code2, Terminal, CheckCircle2, Sparkles, BarChart2 } from "lucide-react";
+import React from "react";
+import { ShieldCheck, Zap, BrainCircuit, Server } from "lucide-react";
 import { t } from "../lib/theme.js";
 import { Reveal } from "./Reveal.jsx";
-import { stack, engineeringTenets } from "../data/content.js";
+import { stackMatrix, engineeringTenets } from "../data/content.js";
 
-const MARQUEE_HIGHLIGHTS = [
-  "Azure OpenAI (GPT-4o)", "Hybrid RAG (BM25 + Vector)", "Google Gemini 3.6 Flash",
-  ".NET 8 / C#", "Python (FastAPI)", "FYERS v3 WebSockets", "Black-Scholes & Greeks",
-  "React & Canvas Charts", "Azure AI Search", "Cosmos DB", "Agentic Tool Calling",
-  "NUnit & PyTest", "Supabase Auth"
+const TICKER_ITEMS = [
+  "✦ ENTERPRISE GEN AI & HYBRID RAG",
+  "✦ ALICE BLUE WEBSOCKETS < 10MS",
+  "✦ AZURE AI SEARCH & OPENAI",
+  "✦ BLACK-SCHOLES GREEKS ENGINE",
+  "✦ ZERO CREDENTIAL LEAKAGE",
+  "✦ 10,00,000+ CONTRACT EMBEDDINGS",
+  "✦ DUOLINGO OBSIDIAN LEAGUE 447+ DAYS",
+  "✦ 44 QUANT STRATEGY MODELS",
+  "✦ CLAUDE CERTIFIED ARCHITECT",
+  "✦ FASTAPI & PYQT6 HUD",
+  "✦ MEDIAN CLIENT LATENCY < 10MS",
+  "✦ HACKERRANK 5-STAR GOLD SQL",
+  "✦ DISTRIBUTED .NET SYSTEMS",
 ];
 
-function StackMarquee() {
-  const track = [...MARQUEE_HIGHLIGHTS, ...MARQUEE_HIGHLIGHTS];
-  return (
-    <div style={{ overflow: "hidden", marginBottom: 34, maskImage: "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)", WebkitMaskImage: "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)" }}>
-      <div className="marquee-track">
-        {track.map((item, i) => (
-          <span key={i} className="marquee-content">
-            <span className="chip chip-iris" style={{ fontSize: 12, padding: "5px 12px" }}>{item}</span>
-          </span>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-const CATEGORY_META = {
-  "Quant & Real-Time Trading": { icon: Zap, color: t.auroraBright, level: "Production Tier", desc: "Sub-millisecond market feed ingestion, in-memory options math, and high-frequency WebSocket broadcasters." },
-  "AI / LLM & RAG": { icon: BrainCircuit, color: t.irisBright, level: "Enterprise Tier", desc: "Hybrid BM25+vector RAG over 10L+ contracts, schema-enforced tool execution, and multi-model agentic pipelines." },
-  "Desktop AI, Audio & Systems": { icon: Terminal, color: t.amberBright, level: "Core Architecture", desc: "Native Windows APIs, real-time Voice Activity Detection (VAD), audio biometrics, and low-latency GUI dispatch." },
-  "Cloud & Distributed Platforms": { icon: Server, color: t.success, level: "Production Cloud", desc: "High-availability enterprise microservices on Azure, transactional serverless databases, and message queues." },
-  "Backend": { icon: Code2, color: t.irisBright, level: "Full-Stack Backbone", desc: "Thread-safe asynchronous APIs, RESTX documentation, connection pooling, and JWT authentication flows." },
-  "Frontend": { icon: Layers, color: t.auroraBright, level: "High-FPS Experience", desc: "Ultra-fluid HTML5 canvas rendering, responsive layouts, real-time telemetry state synchronization." },
-  "DevOps, Testing & QA": { icon: ShieldCheck, color: t.amberBright, level: "Zero-Downtime CI/CD", desc: "Automated regression suites, enterprise Snyk security scans, and continuous deployment pipelines." },
-};
-
 export function Stack() {
-  const [activeGroup, setActiveGroup] = useState(null);
+  const fullTrack = [...TICKER_ITEMS, ...TICKER_ITEMS];
 
   return (
-    <section id="skills" className="section soft-bg" style={{ borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)" }}>
+    <section id="skills" className="section grid-bg">
       <div className="container">
         
         {/* Section Header */}
         <Reveal>
-          <div style={{ marginBottom: 36, maxWidth: 860 }}>
-            <div style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "5px 12px", borderRadius: 999, background: "rgba(124,92,255,0.12)", border: "1px solid rgba(124,92,255,0.3)", marginBottom: 14 }}>
-              <Sparkles size={13} color={t.irisBright} />
-              <span className="font-mono" style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: t.irisBright }}>
-                Tool Proficiency &amp; Technical Stack
-              </span>
+          <div style={{ marginBottom: 32, maxWidth: 840 }}>
+            <div className="section-eyebrow" style={{ marginBottom: 12 }}>
+              08 · Engineering Capabilities &amp; Technical Matrix
             </div>
-            <h2 className="font-display heading-huge" style={{ fontSize: "clamp(30px, 4vw, 44px)", fontWeight: 800, color: t.ink, margin: "0 0 16px", lineHeight: 1.15 }}>
-              Skills &amp; Engineering Disciplines.
+            <h2
+              className="font-display"
+              style={{
+                fontSize: "clamp(28px, 3.4vw, 42px)",
+                fontWeight: 700,
+                color: t.ink,
+                margin: "0 0 14px",
+                lineHeight: 1.12,
+                letterSpacing: "-0.03em",
+              }}
+            >
+              Architectural disciplines &amp;{" "}
+              <span className="font-serif" style={{ color: t.cobalt, fontWeight: 400 }}>
+                technical matrix.
+              </span>
             </h2>
-            <p style={{ fontSize: 16, lineHeight: 1.65, color: t.inkMuted, margin: 0 }}>
-              Deep hands-on proficiency across production AI architectures, quantitative low-latency systems, distributed enterprise clouds, and mission-critical backend microservices.
+            <p style={{ fontSize: 15.5, lineHeight: 1.55, color: t.inkMuted, margin: 0, maxWidth: 680 }}>
+              Practical, production-tested execution across enterprise Generative AI pipelines, low-latency financial sockets, distributed backends, and strict verification. Every capability is verified and visible at a glance.
             </p>
           </div>
         </Reveal>
 
-        {/* Live Marquee Strip */}
-        <StackMarquee />
+        {/* Minimalist High-Impact Numbers Strip (Supertibs Signature Metric Bar) */}
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+            gap: 20,
+            padding: "24px 0",
+            borderTop: "1px solid var(--line)",
+            borderBottom: "1px solid var(--line)",
+            marginBottom: 28,
+          }}
+        >
+          <div>
+            <div className="font-display" style={{ fontSize: "clamp(32px, 3.6vw, 44px)", fontWeight: 800, color: t.ink, lineHeight: 1 }}>
+              10L+
+            </div>
+            <div className="font-mono" style={{ fontSize: 10.5, color: t.inkMuted, textTransform: "uppercase", letterSpacing: "0.1em", marginTop: 6 }}>
+              Enterprise Contracts Indexed
+            </div>
+          </div>
 
-        {/* High-Impact Engineering Architectural Tenets */}
-        <Reveal delay={60}>
-          <div style={{
-            display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 16,
-            marginBottom: 36
-          }}>
-            {engineeringTenets.map((tenet, idx) => {
+          <div>
+            <div className="font-display" style={{ fontSize: "clamp(32px, 3.6vw, 44px)", fontWeight: 800, color: t.ink, lineHeight: 1 }}>
+              &lt; 10ms
+            </div>
+            <div className="font-mono" style={{ fontSize: 10.5, color: t.inkMuted, textTransform: "uppercase", letterSpacing: "0.1em", marginTop: 6 }}>
+              Alice Blue WebSocket Latency
+            </div>
+          </div>
+
+          <div>
+            <div className="font-display" style={{ fontSize: "clamp(32px, 3.6vw, 44px)", fontWeight: 800, color: t.ink, lineHeight: 1 }}>
+              447+
+            </div>
+            <div className="font-mono" style={{ fontSize: 10.5, color: t.inkMuted, textTransform: "uppercase", letterSpacing: "0.1em", marginTop: 6 }}>
+              Continuous Discipline Days
+            </div>
+          </div>
+
+          <div>
+            <div className="font-display" style={{ fontSize: "clamp(32px, 3.6vw, 44px)", fontWeight: 800, color: t.ink, lineHeight: 1 }}>
+              4×
+            </div>
+            <div className="font-mono" style={{ fontSize: 10.5, color: t.inkMuted, textTransform: "uppercase", letterSpacing: "0.1em", marginTop: 6 }}>
+              Certified AI &amp; Cloud Credentials
+            </div>
+          </div>
+        </div>
+
+        {/* Continuous Animated Electric Lime Marquee Strip */}
+        <div
+          style={{
+            background: "#D9F99D",
+            color: "#1E293B",
+            padding: "10px 0",
+            borderRadius: 4,
+            overflow: "hidden",
+            marginBottom: 36,
+          }}
+        >
+          <div className="animate-marquee" style={{ display: "flex", gap: 28 }}>
+            {fullTrack.map((item, i) => (
+              <span
+                key={i}
+                className="font-mono"
+                style={{ fontSize: 11.5, fontWeight: 800, letterSpacing: "0.1em", textTransform: "uppercase", whiteSpace: "nowrap" }}
+              >
+                {item}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        {/* All-In-One Technical Matrix Grid (At-A-Glance: Zero Hidden Tabs) */}
+        <div style={{ marginBottom: 36 }}>
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(340px, 1fr))",
+              gap: 18,
+            }}
+          >
+            {stackMatrix.map((item, idx) => (
+              <div
+                key={item.domain}
+                className="editorial-card"
+                style={{
+                  padding: "22px 24px",
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "space-between",
+                }}
+              >
+                <div>
+                  <div
+                    className="font-mono"
+                    style={{
+                      fontSize: 10.5,
+                      color: t.cobalt,
+                      fontWeight: 700,
+                      textTransform: "uppercase",
+                      letterSpacing: "0.12em",
+                      marginBottom: 6,
+                    }}
+                  >
+                    Domain 0{idx + 1}
+                  </div>
+                  <h3
+                    className="font-display"
+                    style={{
+                      fontSize: 17,
+                      fontWeight: 700,
+                      color: t.ink,
+                      margin: "0 0 6px",
+                      lineHeight: 1.25,
+                    }}
+                  >
+                    {item.domain.replace(/^\d+\.\s*/, "")}
+                  </h3>
+                  <p style={{ fontSize: 13, color: t.inkMuted, margin: "0 0 16px", lineHeight: 1.5 }}>
+                    {item.description}
+                  </p>
+                </div>
+
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: "auto" }}>
+                  {item.skills.map((skill) => (
+                    <span key={skill} className="chip" style={{ fontSize: 11, padding: "4px 9px" }}>
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* 4 Architectural Engineering Tenets */}
+        <div style={{ borderTop: "1px solid var(--line)", paddingTop: 32 }}>
+          <div className="font-mono" style={{ fontSize: 10.5, color: t.inkDim, textTransform: "uppercase", letterSpacing: "0.14em", fontWeight: 700, marginBottom: 18 }}>
+            Core Architectural Tenets
+          </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 16 }}>
+            {engineeringTenets.map((tenet) => {
               const Icon = tenet.icon;
               return (
                 <div
                   key={tenet.title}
-                  className="glass hover-card"
+                  className="editorial-card"
                   style={{
-                    padding: "20px 22px", borderRadius: 16,
-                    border: "1px solid var(--surface-border)",
-                    display: "flex", flexDirection: "column", gap: 8
+                    padding: "20px 18px",
+                    borderLeft: `2px solid ${t.cobalt}`,
                   }}
                 >
-                  <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                    <div style={{
-                      width: 34, height: 34, borderRadius: 10,
-                      background: "rgba(124,92,255,0.12)", border: "1px solid rgba(124,92,255,0.25)",
-                      display: "flex", alignItems: "center", justifyContent: "center"
-                    }}>
-                      <Icon size={16} color={t.irisBright} />
-                    </div>
-                    <h4 className="font-display" style={{ fontSize: 14, fontWeight: 700, color: t.ink, margin: 0 }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 8 }}>
+                    <Icon size={16} color={t.cobalt} />
+                    <h4 className="font-display" style={{ fontSize: 14.5, fontWeight: 700, color: t.ink, margin: 0 }}>
                       {tenet.title}
                     </h4>
                   </div>
-                  <p style={{ fontSize: 12.5, lineHeight: 1.55, color: t.inkSoft, margin: 0 }}>
+                  <p style={{ fontSize: 12.5, color: t.inkMuted, lineHeight: 1.55, margin: 0 }}>
                     {tenet.desc}
                   </p>
                 </div>
               );
             })}
           </div>
-        </Reveal>
-
-        {/* Deep Skill Categories Grid */}
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: 20 }}>
-          {stack.map((g, i) => {
-            const meta = CATEGORY_META[g.group] || { icon: Cpu, color: t.irisBright, level: "Proficient", desc: "" };
-            const Icon = meta.icon;
-            const isHovered = activeGroup === g.group;
-
-            return (
-              <Reveal key={g.group} delay={i * 60} style={{ height: "100%" }}>
-                <div
-                  className="glass hover-card"
-                  onMouseEnter={() => setActiveGroup(g.group)}
-                  onMouseLeave={() => setActiveGroup(null)}
-                  style={{
-                    padding: "24px 26px", height: "100%", borderRadius: 18,
-                    display: "flex", flexDirection: "column",
-                    border: isHovered ? `1.5px solid ${meta.color}` : "1px solid var(--surface-border)",
-                    transition: "all 0.22s ease",
-                    boxShadow: isHovered ? `0 14px 34px -14px rgba(124,92,255,0.25)` : undefined
-                  }}
-                >
-                  {/* Category Header */}
-                  <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 12, marginBottom: 12 }}>
-                    <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                      <div style={{
-                        width: 36, height: 36, borderRadius: 10,
-                        background: `linear-gradient(135deg, rgba(124,92,255,0.15), rgba(31,199,192,0.15))`,
-                        border: "1px solid var(--chip-border)",
-                        display: "flex", alignItems: "center", justifyContent: "center"
-                      }}>
-                        <Icon size={18} color={meta.color} />
-                      </div>
-                      <h3 className="font-display" style={{ fontSize: 16, fontWeight: 700, color: t.ink, margin: 0 }}>
-                        {g.group}
-                      </h3>
-                    </div>
-                    <span className="font-mono" style={{ fontSize: 10, color: meta.color, background: "rgba(255,255,255,0.04)", padding: "3px 9px", borderRadius: 999, border: "1px solid var(--chip-border)", whiteSpace: "nowrap" }}>
-                      {meta.level}
-                    </span>
-                  </div>
-
-                  {/* Summary Description */}
-                  <p style={{ fontSize: 13, color: t.inkSoft, lineHeight: 1.5, margin: "0 0 16px", minHeight: 38 }}>
-                    {meta.desc}
-                  </p>
-
-                  {/* Tech Chips with Interactive Touch */}
-                  <div style={{ display: "flex", flexWrap: "wrap", gap: 7, marginTop: "auto" }}>
-                    {g.items.map(it => (
-                      <span
-                        key={it}
-                        className="chip"
-                        style={{
-                          fontSize: 12, padding: "4px 10px",
-                          background: "var(--chip-bg)",
-                          borderColor: "var(--chip-border)",
-                          color: "var(--ink)",
-                          fontWeight: 500
-                        }}
-                      >
-                        {it}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </Reveal>
-            );
-          })}
         </div>
 
       </div>
     </section>
   );
 }
-

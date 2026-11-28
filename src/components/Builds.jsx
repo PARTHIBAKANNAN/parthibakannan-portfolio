@@ -1,157 +1,264 @@
-import React from "react";
-import { Github, ArrowUpRight, Sparkles, Layers, Video, Zap, Bot, ExternalLink, Cpu } from "lucide-react";
+import React, { useState } from "react";
+import { Github, ArrowUpRight, ExternalLink, Bot, Heart, Bike, Hand, CheckCircle2 } from "lucide-react";
 import { t } from "../lib/theme.js";
 import { Reveal } from "./Reveal.jsx";
 import { hackathonWork } from "../data/projects.js";
 
 export function Builds() {
+  const [selectedId, setSelectedId] = useState(hackathonWork[0].id);
+  const activeProject = hackathonWork.find((p) => p.id === selectedId) || hackathonWork[0];
+
   return (
-    <section id="builds" className="section-tight soft-bg" style={{ borderTop: "1px solid var(--line)" }}>
+    <section id="builds" className="section grid-bg">
       <div className="container">
+        
+        {/* Section Header */}
         <Reveal>
-          <div style={{ marginBottom: 34, maxWidth: 740 }}>
-            <div className="section-eyebrow" style={{ marginBottom: 10 }}>Selected Personal Projects</div>
-            <h2 className="font-display heading-huge" style={{ fontSize: "clamp(26px, 3.5vw, 36px)", fontWeight: 800, color: t.ink, margin: "0 0 12px", lineHeight: 1.15 }}>
-              Personal AI experiments &amp; applications.
-            </h2>
-            <p style={{ fontSize: 15, lineHeight: 1.6, color: t.inkMuted, margin: 0 }}>
-              A small set of full-stack experiments spanning voice interfaces, guided wellness interactions, route matching, and in-browser computer vision.
-            </p>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "flex-end",
+              justifyContent: "space-between",
+              marginBottom: 36,
+              flexWrap: "wrap",
+              gap: 20,
+            }}
+          >
+            <div>
+              <div className="section-eyebrow" style={{ marginBottom: 14 }}>
+                03 · Built &amp; Shipped · Independent AI Systems
+              </div>
+              <h2
+                className="font-display"
+                style={{
+                  fontSize: "clamp(30px, 3.8vw, 46px)",
+                  fontWeight: 700,
+                  color: t.ink,
+                  margin: 0,
+                  lineHeight: 1.12,
+                  letterSpacing: "-0.03em",
+                }}
+              >
+                Products I didn't just design —{" "}
+                <span className="font-serif" style={{ color: t.coral, fontWeight: 400 }}>
+                  I shipped.
+                </span>
+              </h2>
+            </div>
+
+            <a
+              href="https://github.com/PARTHIBAKANNAN?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-mono hide-mobile"
+              style={{
+                fontSize: 12,
+                fontWeight: 600,
+                color: t.ink,
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 4,
+                textTransform: "uppercase",
+                letterSpacing: "0.1em",
+              }}
+            >
+              All Repositories <ArrowUpRight size={14} />
+            </a>
           </div>
         </Reveal>
 
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(340px, 1fr))", gap: 24 }}>
-          {hackathonWork.map((h, i) => {
-            const Icon = h.icon;
-            const accent = h.accent === "iris" ? t.irisBright : t.auroraBright;
-            const accentDeep = h.accent === "iris" ? t.irisDeep : "#0B8A85";
-            const isLive = h.status && h.status.includes("Live");
-
-            return (
-              <Reveal key={h.title} delay={i * 90} style={{ height: "100%" }}>
-                <div className="glass hover-card" style={{
-                  height: "100%", display: "flex", flexDirection: "column", overflow: "hidden",
-                  borderRadius: 20, border: "1px solid var(--surface-border)"
-                }}>
-                  {h.image && (
-                    <div style={{ position: "relative", height: 160, flexShrink: 0, overflow: "hidden" }}>
-                      <img
-                        src={h.image}
-                        alt=""
-                        aria-hidden="true"
-                        style={{
-                          width: "100%", height: "100%", objectFit: "cover", display: "block",
-                          transition: "transform 0.4s ease"
-                        }}
-                      />
-                      <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(10,12,20,0.1) 20%, rgba(10,12,20,0.85))" }} />
-                      
-                      {/* Live Badge */}
-                      {isLive && (
-                        <div style={{
-                          position: "absolute", top: 14, right: 14,
-                          background: "rgba(10,14,26,0.85)", border: `1px solid ${t.success}`,
-                          borderRadius: 999, padding: "4px 10px", display: "flex", alignItems: "center", gap: 6,
-                          fontSize: 10.5, fontFamily: "'JetBrains Mono', monospace", color: t.success, fontWeight: 700,
-                          backdropFilter: "blur(8px)"
-                        }}>
-                          <span style={{ width: 6, height: 6, borderRadius: 3, background: t.success, animation: "pulseSoft 1.5s infinite" }} />
-                          {h.status}
-                        </div>
-                      )}
-
-                      {/* Icon */}
-                      <div style={{
-                        position: "absolute", left: 20, bottom: -20, width: 44, height: 44, borderRadius: 12,
-                        background: `linear-gradient(135deg, ${accent}, ${accentDeep})`, display: "flex", alignItems: "center", justifyContent: "center",
-                        boxShadow: `inset 0 1px 0 rgba(255,255,255,0.3), 0 14px 28px -10px ${accent}88`
-                      }}>
-                        <Icon size={20} color="#fff" strokeWidth={2.2} />
+        {/* Compact At-A-Glance Master-Detail Layout */}
+        <div style={{ display: "grid", gridTemplateColumns: "300px 1fr", gap: 24, alignItems: "start" }} className="proj-grid">
+          
+          {/* Left Index Nav Menu */}
+          <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+            {hackathonWork.map((project, idx) => {
+              const isSelected = project.id === selectedId;
+              const Icon = project.icon;
+              return (
+                <button
+                  key={project.id}
+                  onClick={() => setSelectedId(project.id)}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    padding: "16px 18px",
+                    borderRadius: 4,
+                    background: isSelected ? "var(--btn-primary-bg)" : "var(--surface-from)",
+                    color: isSelected ? "var(--btn-primary-text)" : "var(--ink)",
+                    border: isSelected ? "1px solid var(--ink)" : "1px solid var(--surface-border)",
+                    textAlign: "left",
+                    cursor: "pointer",
+                    transition: "all 0.18s cubic-bezier(0.16, 1, 0.3, 1)",
+                  }}
+                >
+                  <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+                    <div
+                      style={{
+                        width: 30,
+                        height: 30,
+                        borderRadius: 4,
+                        background: isSelected ? "rgba(255,255,255,0.15)" : "var(--surface-to)",
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        color: isSelected ? "#FFFFFF" : t.cobalt,
+                      }}
+                    >
+                      <Icon size={15} />
+                    </div>
+                    <div>
+                      <div className="font-display" style={{ fontSize: 14.5, fontWeight: 700, lineHeight: 1.2 }}>
+                        {project.title}
+                      </div>
+                      <div className="font-mono" style={{ fontSize: 10, opacity: isSelected ? 0.8 : 0.6, marginTop: 2 }}>
+                        0{idx + 1} · {project.status.split("·")[0].trim()}
                       </div>
                     </div>
-                  )}
-
-                  <div style={{ padding: 24, paddingTop: h.image ? 32 : 24, display: "flex", flexDirection: "column", flex: 1 }}>
-                    <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 10, marginBottom: 4 }}>
-                      <h3 className="font-display" style={{ fontSize: 20, fontWeight: 800, color: t.ink, margin: 0 }}>{h.title}</h3>
-                    </div>
-                    {h.subtitle && (
-                      <div className="font-mono" style={{ fontSize: 11, color: accent, fontWeight: 600, marginBottom: 12 }}>
-                        {h.subtitle}
-                      </div>
-                    )}
-                    
-                    <p style={{ fontSize: 13.5, color: t.inkSoft, lineHeight: 1.6, margin: "0 0 16px" }}>{h.desc}</p>
-                    
-                    {/* Agentic Architecture Highlights */}
-                    {h.agenticHighlights && (
-                      <div style={{
-                        marginBottom: 18, padding: "12px 14px", borderRadius: 12,
-                        background: "rgba(124,92,255,0.04)", border: "1px solid rgba(124,92,255,0.12)"
-                      }}>
-                        <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 11, fontWeight: 700, color: t.auroraBright, fontFamily: "'JetBrains Mono', monospace", marginBottom: 8, textTransform: "uppercase" }}>
-                          <Bot size={13} /> Agentic AI Architecture:
-                        </div>
-                        <ul style={{ margin: 0, paddingLeft: 16, fontSize: 12, lineHeight: 1.55, color: t.inkSoft }}>
-                          {h.agenticHighlights.map((hl, idx) => (
-                            <li key={idx} style={{ marginBottom: 4 }}>{hl}</li>
-                          ))}
-                        </ul>
-                      </div>
-                    )}
-
-                    {h.videoUrl && (
-                      <div style={{ marginBottom: 16, borderRadius: 12, overflow: "hidden", border: `1px solid rgba(124,92,255,0.25)`, background: "#000" }}>
-                        <iframe
-                          src={h.videoUrl}
-                          width="100%"
-                          height="180"
-                          allow="autoplay"
-                          loading="lazy"
-                          style={{ display: "block", border: "none" }}
-                          title={`${h.title} demo`}
-                        />
-                      </div>
-                    )}
-
-                    <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 20 }}>
-                      {h.tech.map(tech => <span key={tech} className="chip" style={{ fontSize: 11 }}>{tech}</span>)}
-                    </div>
-
-                    {/* Action Deck */}
-                    <div style={{ marginTop: "auto", paddingTop: 16, borderTop: "1px solid var(--line)", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 10 }}>
-                      {h.liveUrl && (
-                        <a
-                          href={h.liveUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="btn-primary"
-                          style={{
-                            padding: "8px 16px", fontSize: 12.5, fontWeight: 700,
-                            background: `linear-gradient(135deg, ${accent}, ${accentDeep})`
-                          }}
-                        >
-                          Launch Live App <ExternalLink size={13} />
-                        </a>
-                      )}
-                      {h.github && (
-                        <a
-                          href={h.github}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 12.5, fontWeight: 700, color: t.irisBright }}
-                        >
-                          <Github size={14} /> Repository <ArrowUpRight size={13} />
-                        </a>
-                      )}
-                    </div>
-
                   </div>
+
+                  <ArrowUpRight size={13} style={{ opacity: isSelected ? 1 : 0.3 }} />
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Right Featured Exhibition Dossier (Compact: Zero Nested Scrolling) */}
+          <div className="window-mockup" style={{ padding: 0 }}>
+            
+            {/* Dossier Header Chrome */}
+            <div
+              style={{
+                padding: "12px 22px",
+                background: "var(--surface-strong-to)",
+                borderBottom: "1px solid var(--surface-border-strong)",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                flexWrap: "wrap",
+                gap: 10,
+              }}
+            >
+              <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                <span className="font-mono" style={{ fontSize: 10.5, fontWeight: 700, color: t.inkDim }}>
+                  SPECIFICATION
+                </span>
+                <span style={{ color: "var(--line)" }}>/</span>
+                <span className="font-mono" style={{ fontSize: 11, color: t.ink, fontWeight: 600 }}>
+                  {activeProject.id}
+                </span>
+              </div>
+
+              <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+                <span
+                  className="chip"
+                  style={{
+                    background: activeProject.liveUrl ? "rgba(16, 185, 129, 0.12)" : "rgba(99, 102, 241, 0.12)",
+                    color: activeProject.liveUrl ? "#059669" : t.cobalt,
+                    borderColor: activeProject.liveUrl ? "rgba(16, 185, 129, 0.25)" : "rgba(99, 102, 241, 0.25)",
+                    fontSize: 10.5,
+                  }}
+                >
+                  ● {activeProject.status}
+                </span>
+
+                {activeProject.liveUrl && (
+                  <a
+                    href={activeProject.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-primary"
+                    style={{ padding: "6px 12px", fontSize: 11.5 }}
+                  >
+                    Launch App <ExternalLink size={12} />
+                  </a>
+                )}
+
+                {activeProject.github && (
+                  <a
+                    href={activeProject.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-ghost"
+                    style={{ padding: "6px 10px", fontSize: 11.5 }}
+                  >
+                    <Github size={13} /> Code <ArrowUpRight size={11} />
+                  </a>
+                )}
+              </div>
+            </div>
+
+            {/* Dossier Body */}
+            <div style={{ padding: "26px 26px" }}>
+              
+              <div style={{ marginBottom: 18 }}>
+                <h3 className="font-display" style={{ fontSize: 24, fontWeight: 800, color: t.ink, margin: "0 0 4px" }}>
+                  {activeProject.title}
+                </h3>
+                <div className="font-mono" style={{ fontSize: 11.5, color: t.cobalt, fontWeight: 600 }}>
+                  {activeProject.subtitle}
                 </div>
-              </Reveal>
-            );
-          })}
+              </div>
+
+              {/* Concept & Business Problem Compact Grid */}
+              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16, marginBottom: 20 }} className="proj-grid">
+                <div style={{ background: "var(--surface-to)", border: "1px solid var(--surface-border)", borderRadius: 4, padding: "14px 16px" }}>
+                  <div className="font-mono" style={{ fontSize: 10, color: t.inkDim, textTransform: "uppercase", letterSpacing: "0.1em", fontWeight: 700, marginBottom: 6 }}>
+                    01 · Core Product Concept
+                  </div>
+                  <p style={{ fontSize: 13, color: t.inkSoft, lineHeight: 1.5, margin: 0 }}>
+                    {activeProject.concept}
+                  </p>
+                </div>
+
+                <div style={{ background: "var(--surface-to)", border: "1px solid var(--surface-border)", borderRadius: 4, padding: "14px 16px" }}>
+                  <div className="font-mono" style={{ fontSize: 10, color: t.inkDim, textTransform: "uppercase", letterSpacing: "0.1em", fontWeight: 700, marginBottom: 6 }}>
+                    02 · Real-World Business Problem
+                  </div>
+                  <p style={{ fontSize: 13, color: t.inkSoft, lineHeight: 1.5, margin: 0 }}>
+                    {activeProject.businessProblem}
+                  </p>
+                </div>
+              </div>
+
+              {/* Engineering Highlights */}
+              <div style={{ marginBottom: 20 }}>
+                <div className="font-mono" style={{ fontSize: 10.5, color: t.inkDim, textTransform: "uppercase", letterSpacing: "0.1em", fontWeight: 700, marginBottom: 10 }}>
+                  Applied Engineering &amp; Architectural Techniques
+                </div>
+                <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                  {activeProject.highlights.map((hl, idx) => (
+                    <div key={idx} style={{ display: "flex", alignItems: "flex-start", gap: 8 }}>
+                      <CheckCircle2 size={14} color={t.cobalt} style={{ flexShrink: 0, marginTop: 2 }} />
+                      <span style={{ fontSize: 12.5, color: t.inkSoft, lineHeight: 1.5 }}>
+                        {hl}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Tech Matrix Chips */}
+              <div>
+                <div className="font-mono" style={{ fontSize: 10.5, color: t.inkDim, textTransform: "uppercase", letterSpacing: "0.1em", fontWeight: 700, marginBottom: 8 }}>
+                  Applied Technologies &amp; Tooling
+                </div>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
+                  {activeProject.tech.map((tool) => (
+                    <span key={tool} className="chip" style={{ fontSize: 10.5, padding: "3px 8px" }}>
+                      {tool}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
         </div>
+
       </div>
     </section>
   );

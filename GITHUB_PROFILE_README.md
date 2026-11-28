@@ -60,16 +60,13 @@
 
 ### ⚡ Architectural Executive Overview
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=80&section=header&text=⚡%20ARCHITECTURAL%20PILLARS%20%26%20PRODUCTION%20SYSTEMS&fontSize=24&fontColor=1FC7C0&stroke=7C5CFF&strokeWidth=2&animation=fadeIn" width="100%" alt="Architectural Overview" />
-</div>
-<br />
-
 <table width="100%" border="0">
   <tr>
     <td width="50%" valign="top">
       <div align="center">
-        <img src="https://img.shields.io/badge/ENTERPRISE_GEN_AI-10L+_CONTRACTS-0033A0?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Enterprise Gen AI" />
+        <a href="https://parthibakannan-portfolio.pages.dev/#work">
+          <img src="https://img.shields.io/badge/ENTERPRISE_GEN_AI-10L+_CONTRACTS-0033A0?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Enterprise Gen AI" />
+        </a>
         <br />
         <img src="https://img.shields.io/badge/STATUS-🟢_PRODUCTION_ACTIVE-0FA968?style=flat-square" alt="Status" />
         <img src="https://img.shields.io/badge/LATENCY-⚡_3--5s_STREAMING-1FC7C0?style=flat-square" alt="Latency" />
@@ -91,7 +88,9 @@
     </td>
     <td width="50%" valign="top">
       <div align="center">
-        <img src="https://img.shields.io/badge/QUANT_SYSTEMS-ALICE_BLUE_SUB--10ms-7C5CFF?style=for-the-badge&logo=speedtest&logoColor=white" alt="Quant Systems" />
+        <a href="https://trading-dashboard-1.duckdns.org/">
+          <img src="https://img.shields.io/badge/QUANT_SYSTEMS-ALICE_BLUE_SUB--10ms-7C5CFF?style=for-the-badge" alt="Quant Systems" />
+        </a>
         <br />
         <img src="https://img.shields.io/badge/FEED-⚡_BINARY_WEBSOCKETS-FF4B4B?style=flat-square" alt="Socket" />
         <img src="https://img.shields.io/badge/TRACKING-📊_210_STOCKS_+_3_INDICES-F59E0B?style=flat-square" alt="Tracking" />
@@ -115,7 +114,9 @@
   <tr>
     <td width="50%" valign="top">
       <div align="center">
-        <img src="https://img.shields.io/badge/AUTONOMOUS_AGENTS-DESKTOP_&_WEB-10B981?style=for-the-badge&logo=robot&logoColor=white" alt="Autonomous Agents" />
+        <a href="https://therabot-beryl.vercel.app/">
+          <img src="https://img.shields.io/badge/AUTONOMOUS_AGENTS-DESKTOP_&_WEB-10B981?style=for-the-badge" alt="Autonomous Agents" />
+        </a>
         <br />
         <img src="https://img.shields.io/badge/BRAIN-🧠_GEMINI_+_OLLAMA-8A2BE2?style=flat-square" alt="Dual Brain" />
         <img src="https://img.shields.io/badge/LATENCY-⚡_SUB--100ms_LAUNCH-10B981?style=flat-square" alt="Latency" />
@@ -137,7 +138,7 @@
     </td>
     <td width="50%" valign="top">
       <div align="center">
-        <img src="https://img.shields.io/badge/CREDENTIALS-HONORS_&_PURSUIT-F5A623?style=for-the-badge&logo=googlekeep&logoColor=black" alt="Credentials" />
+        <img src="https://img.shields.io/badge/CREDENTIALS-HONORS_&_PURSUIT-F5A623?style=for-the-badge" alt="Credentials" />
         <br />
         <img src="https://img.shields.io/badge/AWARD-🏆_GLOBAL_ADM_STAR_2025-FFB800?style=flat-square" alt="ADM Star" />
         <img src="https://img.shields.io/badge/STREAK-🔥_447+_DAYS-FF4B4B?style=flat-square" alt="Streak" />

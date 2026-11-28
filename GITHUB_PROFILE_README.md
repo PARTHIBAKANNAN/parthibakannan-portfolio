@@ -61,8 +61,7 @@
 ### ⚡ Architectural Executive Overview
 
 <div align="center">
-  <!-- Dynamic Cyber Architectural Feed -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2600&pause=1100&color=1FC7C0&center=true&vCenter=true&multiline=true&width=860&height=95&lines=⚡+ENTERPRISE+GEN+AI%3A+10L%2B+Contracts+Indexed+%C2%B7+Azure+AI+Search+(BM25+%2B+Vector)+%C2%B7+GPT-4o+Streaming;⚡+QUANT+CORE%3A+NUKEBOX+(44+Strats+%C2%B7+Black-Scholes+Greeks)+%C2%B7+Alice+Blue+%3C10ms+Binary+Sockets;⚡+INTRADAY+SCREENER%3A+PulseHunter+Tracking+210+Liquid+Equities+%C2%B7+6+Quant+Models+%C2%B7+CPR;⚡+AUTONOMOUS+AGENTS%3A+J.A.R.V.I.S.+(PyQt6+Arc+Reactor)+%C2%B7+TheraBot+(CBT+AI)+%C2%B7+SmartRide" alt="Architectural Stream" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=80&section=header&text=⚡%20ARCHITECTURAL%20PILLARS%20%26%20PRODUCTION%20SYSTEMS&fontSize=24&fontColor=1FC7C0&stroke=7C5CFF&strokeWidth=2&animation=fadeIn" width="100%" alt="Architectural Overview" />
 </div>
 <br />
 
@@ -85,14 +84,14 @@
       </ul>
       <p align="center">
         <img src="https://img.shields.io/badge/Azure_AI_Search-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-        <img src="https://img.shields.io/badge/Azure_OpenAI_(GPT--4o)-412991?style=flat-square&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/Azure_OpenAI_GPT--4o-412991?style=flat-square&logo=openai&logoColor=white" />
         <img src="https://img.shields.io/badge/.NET_8_Web_API-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
         <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
       <div align="center">
-        <img src="https://img.shields.io/badge/QUANT_SYSTEMS-ALICE_BLUE_<10ms-7C5CFF?style=for-the-badge&logo=speedtest&logoColor=white" alt="Quant Systems" />
+        <img src="https://img.shields.io/badge/QUANT_SYSTEMS-ALICE_BLUE_SUB--10ms-7C5CFF?style=for-the-badge&logo=speedtest&logoColor=white" alt="Quant Systems" />
         <br />
         <img src="https://img.shields.io/badge/FEED-⚡_BINARY_WEBSOCKETS-FF4B4B?style=flat-square" alt="Socket" />
         <img src="https://img.shields.io/badge/TRACKING-📊_210_STOCKS_+_3_INDICES-F59E0B?style=flat-square" alt="Tracking" />
@@ -119,7 +118,7 @@
         <img src="https://img.shields.io/badge/AUTONOMOUS_AGENTS-DESKTOP_&_WEB-10B981?style=for-the-badge&logo=robot&logoColor=white" alt="Autonomous Agents" />
         <br />
         <img src="https://img.shields.io/badge/BRAIN-🧠_GEMINI_+_OLLAMA-8A2BE2?style=flat-square" alt="Dual Brain" />
-        <img src="https://img.shields.io/badge/LATENCY-⚡_<100ms_LAUNCH-10B981?style=flat-square" alt="Latency" />
+        <img src="https://img.shields.io/badge/LATENCY-⚡_SUB--100ms_LAUNCH-10B981?style=flat-square" alt="Latency" />
       </div>
       <br />
       <b>🤖 Independent AI Products & Agents</b>

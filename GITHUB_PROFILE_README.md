@@ -33,67 +33,134 @@
 
 ---
 
-### 📊 Live GitHub Engineering Telemetry
+### 📊 Live Engineering Telemetry & Technical Arsenal
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🛠️ Languages and Tools :</h3>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=aws,gcp,anaconda,arduino,react,bash,c,cpp,docker,flask,git,github,html,js,kafka,mysql,nodejs,opencv,postman,py,pytorch,r,sklearn,tensorflow,vscode&perline=5" alt="Languages and Tools" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>📈 Most Used Languages :</h3>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PARTHIBAKANNAN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1FC7C0&text_color=c9d1d9" alt="Top Languages" width="100%" />
+      <br /><br />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=PARTHIBAKANNAN&theme=tokyonight&hide_border=true&background=0D1117&ring=7C5CFF&fire=FF4B4B&currStreakLabel=1FC7C0" alt="GitHub Streak" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=PARTHIBAKANNAN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1FC7C0&icon_color=7C5CFF&text_color=c9d1d9" alt="GitHub Stats" width="100%" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=PARTHIBAKANNAN&theme=tokyonight&hide_border=true&background=0D1117&ring=7C5CFF&fire=FF4B4B&currStreakLabel=1FC7C0" alt="GitHub Streak" width="100%" />
-      </td>
-    </tr>
-  </table>
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PARTHIBAKANNAN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1FC7C0&text_color=c9d1d9" alt="Top Languages" width="60%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=PARTHIBAKANNAN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1FC7C0&icon_color=7C5CFF&text_color=c9d1d9" alt="GitHub Stats" width="60%" />
 </div>
 
 ---
 
 ### ⚡ Architectural Executive Overview
 
-```yaml
-Enterprise Generative AI (Cognizant / Healthcare Platform · CVS Health):
-  Role: Gen AI Developer at Cognizant (.NET & Python)
-  Repository Scale: 10,00,000+ legal contracts indexed with Hybrid RAG on Azure AI Search (BM25 + text-embedding-3)
-  Shipped Capabilities:
-    - Contract Keyword Search: Sub-second clause retrieval with verifiable page-level source citations
-    - Contract Chatbot: GPT-4o conversational RAG layer streaming grounded responses via Server-Sent Events (SSE) in 3–5s
-    - Contract PDF Compare Agent: Asynchronous semantic difference analyzer via Azure Service Bus queues with automated risk classification
-    - SDLC Agentic AI Tool: Autonomous Claude 3.5 Sonnet development loop (Jira user story → plan → Playwright E2E testing → GitHub PR)
+<div align="center">
+  <!-- Dynamic Cyber Architectural Feed -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2600&pause=1100&color=1FC7C0&center=true&vCenter=true&multiline=true&width=860&height=95&lines=⚡+ENTERPRISE+GEN+AI%3A+10L%2B+Contracts+Indexed+%C2%B7+Azure+AI+Search+(BM25+%2B+Vector)+%C2%B7+GPT-4o+Streaming;⚡+QUANT+CORE%3A+NUKEBOX+(44+Strats+%C2%B7+Black-Scholes+Greeks)+%C2%B7+Alice+Blue+%3C10ms+Binary+Sockets;⚡+INTRADAY+SCREENER%3A+PulseHunter+Tracking+210+Liquid+Equities+%C2%B7+6+Quant+Models+%C2%B7+CPR;⚡+AUTONOMOUS+AGENTS%3A+J.A.R.V.I.S.+(PyQt6+Arc+Reactor)+%C2%B7+TheraBot+(CBT+AI)+%C2%B7+SmartRide" alt="Architectural Stream" />
+</div>
+<br />
 
-High-Frequency Quantitative Systems (Alice Blue WebSocket <10ms):
-  NUKEBOX (OptionsSimulator):
-    Scope: Algorithmic derivatives simulation & strategy research platform (NIFTY, SENSEX, BANKNIFTY)
-    Strategy Matrix: 44 active quantitative strategy variants across Call & Put regimes
-    Live Greeks Engine: Delta (Δ), Gamma (Γ), Theta (Θ), and Vega (V) computed via pure Black-Scholes core
-    Streaming Feed: Alice Blue binary WebSockets (<10ms streaming latency)
-    Execution Track: 930+ simulated trades with 44.19% win rate, capital buffer limits, and Telegram risk alerts
-    Commercial Roadmap: Moving from personalized team alpha into a commercial subscription platform
-  PulseHunter (TradeDashBoard):
-    Scope: Institutional-grade real-time market intelligence & momentum screener
-    Tracked Equities: 210 liquid NSE F&O stocks + NIFTY benchmark index
-    Streaming Feed: Alice Blue binary tick WebSocket (<10ms updates)
-    Algorithmic Models: 6 deployed quantitative models, Central Pivot Range (CPR: Pivot/TC/BC), Footprint delta absorption
-    Signal Audit Copilot: Google Gemini 3.6 Flash red-flag analysis (CONFIRM vs SKIP_TRAP)
-    Commercial Roadmap: Actively engineered as a subscription-based intraday screener
-
-Independent AI Products & Autonomous Agents:
-  J.A.R.V.I.S.: Iron Man Arc Reactor desktop companion in PyQt6 with Voice Activity Detection (VAD), acoustic voice biometrics, <100ms instant Windows launcher, and dual cognitive engine (Google Gemini 3.6 Flash + Ollama local LLM)
-  TheraBot: AI mental wellness companion featuring autonomous tool calling ([AGENT_ACTION:BREATHE], CBT thought records), bi-directional voice (STT/TTS), 432Hz harmonic soundscapes, and somatic tension heatmap
-  SmartRide Chennai: Urban bike pooling platform for Chennai tech corridors (OMR, GST Road) with Gemini AI corridor vector matching, turn-by-turn Leaflet OSRM road polylines, Pink Rides for women, and 3-tap 112 police SOS
-  Sign Language Recognition: 60 FPS in-browser WebAssembly sign interpreter translating webcam hand gestures to A–Z alphabet via MediaPipe 21 landmarks + Random Forest with Web Speech API voice synthesis
-
-Discipline, Credentials & Continuous Pursuit:
-  Cognizant Honor: Global ADM Star Award 2025
-  Certifications: Microsoft Certified Azure AI Engineer · Anthropic Certified Claude Architect
-  Education: B.Tech in CSE (90% Distinction) · IIT Madras Diploma in Programming · SSLC (94%) · Class XII (84%)
-  SQL Discipline: HackerRank 5-Star Gold Badge (★★★★★)
-  Duolingo Continuous Streak: 447+ Days Continuous 🔥 · Diamond League · 710 Elo in Duolingo Chess
-  Linguistic Proficiency: English (Fluent), Tamil (Native), Telugu (Native), Japanese, Hindi, German
-```
+<table width="100%" border="0">
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/ENTERPRISE_GEN_AI-10L+_CONTRACTS-0033A0?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Enterprise Gen AI" />
+        <br />
+        <img src="https://img.shields.io/badge/STATUS-🟢_PRODUCTION_ACTIVE-0FA968?style=flat-square" alt="Status" />
+        <img src="https://img.shields.io/badge/LATENCY-⚡_3--5s_STREAMING-1FC7C0?style=flat-square" alt="Latency" />
+      </div>
+      <br />
+      <b>🏥 Cognizant · Healthcare Platform (CVS Health)</b>
+      <ul>
+        <li><b>Hybrid Search Engine</b>: Azure AI Search combining BM25 lexical ranking + <code>text-embedding-3</code> vector embeddings across <b>10,00,000+ legal contracts</b>.</li>
+        <li><b>Conversational RAG</b>: GPT-4o dynamic context bounding with Server-Sent Events (SSE) streaming answers in 3–5s with verifiable source citations.</li>
+        <li><b>Async PDF Redline Agent</b>: Automated contract amendments differencing via Azure Service Bus queues with legal risk classification.</li>
+        <li><b>Autonomous SDLC Tool</b>: Claude 3.5 Sonnet development loop (Jira user story → plan → Playwright E2E testing → PR).</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Azure_AI_Search-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+        <img src="https://img.shields.io/badge/Azure_OpenAI_(GPT--4o)-412991?style=flat-square&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/.NET_8_Web_API-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/QUANT_SYSTEMS-ALICE_BLUE_<10ms-7C5CFF?style=for-the-badge&logo=speedtest&logoColor=white" alt="Quant Systems" />
+        <br />
+        <img src="https://img.shields.io/badge/FEED-⚡_BINARY_WEBSOCKETS-FF4B4B?style=flat-square" alt="Socket" />
+        <img src="https://img.shields.io/badge/TRACKING-📊_210_STOCKS_+_3_INDICES-F59E0B?style=flat-square" alt="Tracking" />
+      </div>
+      <br />
+      <b>⚡ High-Frequency Quantitative Labs</b>
+      <ul>
+        <li><b>NUKEBOX (<a href="https://nukebox.duckdns.org/">Live Lab</a>)</b>: Algorithmic derivatives simulation with <b>44 strategy variants</b> across NIFTY, SENSEX & BANKNIFTY with pure in-memory <b>Black-Scholes Greeks engine</b> (Δ, Γ, Θ, V).</li>
+        <li><b>PulseHunter (<a href="https://trading-dashboard-1.duckdns.org/">Live Screener</a>)</b>: <b>210 liquid NSE F&O equities</b> screened in real-time via Alice Blue binary ticks (&lt;10ms) with Central Pivot Range (CPR) & Footprint delta.</li>
+        <li><b>AI Signal Auditor</b>: Google Gemini 3.6 Flash automated pre-market & breakout audit (<code>CONFIRM</code> vs <code>SKIP_TRAP</code>).</li>
+        <li><b>Commercial Roadmap</b>: Professional subscription architecture for retail & proprietary intraday traders.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python_FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/Alice_Blue_Socket-003366?style=flat-square" />
+        <img src="https://img.shields.io/badge/Black--Scholes-111111?style=flat-square" />
+        <img src="https://img.shields.io/badge/Gemini_Flash-4285F4?style=flat-square&logo=google&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/AUTONOMOUS_AGENTS-DESKTOP_&_WEB-10B981?style=for-the-badge&logo=robot&logoColor=white" alt="Autonomous Agents" />
+        <br />
+        <img src="https://img.shields.io/badge/BRAIN-🧠_GEMINI_+_OLLAMA-8A2BE2?style=flat-square" alt="Dual Brain" />
+        <img src="https://img.shields.io/badge/LATENCY-⚡_<100ms_LAUNCH-10B981?style=flat-square" alt="Latency" />
+      </div>
+      <br />
+      <b>🤖 Independent AI Products & Agents</b>
+      <ul>
+        <li><b>J.A.R.V.I.S. Desktop</b>: Iron Man Arc Reactor companion in PyQt6 with Voice Activity Detection (VAD), acoustic voice biometrics, and instant system control.</li>
+        <li><b>TheraBot (<a href="https://therabot-beryl.vercel.app/">Live App</a>)</b>: Mental wellness companion with autonomous tool execution (<code>[AGENT_ACTION:BREATHE]</code>), 432Hz binaural acoustics, and somatic tension mapping.</li>
+        <li><b>SmartRide Chennai (<a href="https://bike-ride-share.vercel.app/">Live App</a>)</b>: Urban bike pooling with Gemini AI corridor vector matching, turn-by-turn Leaflet OSRM, Pink Rides, and police 112 SOS.</li>
+        <li><b>SignLanguageRecognition (<a href="https://parthibakannan.github.io/SignLanguageRecognition/">Live App</a>)</b>: 60 FPS in-browser WebAssembly gesture recognition via MediaPipe 21 landmarks + Random Forest.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white" />
+        <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" />
+        <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" />
+        <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/CREDENTIALS-HONORS_&_PURSUIT-F5A623?style=for-the-badge&logo=googlekeep&logoColor=black" alt="Credentials" />
+        <br />
+        <img src="https://img.shields.io/badge/AWARD-🏆_GLOBAL_ADM_STAR_2025-FFB800?style=flat-square" alt="ADM Star" />
+        <img src="https://img.shields.io/badge/STREAK-🔥_447+_DAYS-FF4B4B?style=flat-square" alt="Streak" />
+      </div>
+      <br />
+      <b>🎓 Honors, Certifications & Continuous Mastery</b>
+      <ul>
+        <li><b>Cognizant Recognition</b>: Honored with <b>Global ADM Star Award 2025</b> for production enterprise Gen AI delivery.</li>
+        <li><b>Certified Architect</b>: Microsoft Certified Azure AI Engineer · Anthropic Certified Claude Architect.</li>
+        <li><b>Academics</b>: B.Tech in CSE (<b>90% Distinction</b>) · <b>IIT Madras</b> Diploma in Programming · SSLC (94%) · Class XII (84%).</li>
+        <li><b>Discipline & Problem Solving</b>: HackerRank <b>5-Star Gold SQL</b> (★★★★★) · Duolingo <b>447+ Day Continuous Streak 🔥</b> (Diamond League · 710 Elo Chess).</li>
+        <li><b>Linguistics</b>: English (Fluent), Tamil (Native), Telugu (Native), Japanese, Hindi, German.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Microsoft_Certified-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
+        <img src="https://img.shields.io/badge/Anthropic_Claude-D97706?style=flat-square&logo=anthropic&logoColor=white" />
+        <img src="https://img.shields.io/badge/IIT_Madras-F5A623?style=flat-square" />
+        <img src="https://img.shields.io/badge/HackerRank_Gold-0FA968?style=flat-square&logo=hackerrank&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 

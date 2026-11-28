@@ -46,15 +46,19 @@
     <td width="50%" align="center" valign="top">
       <h3>📈 Most Used Languages :</h3>
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PARTHIBAKANNAN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1FC7C0&text_color=c9d1d9" alt="Top Languages" width="100%" />
-      <br /><br />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>📊 GitHub Engineering Stats :</h3>
+      <img src="https://github-readme-stats.vercel.app/api?username=PARTHIBAKANNAN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1FC7C0&icon_color=7C5CFF&text_color=c9d1d9" alt="GitHub Stats" width="100%" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>🔥 Total Contributions & Streak :</h3>
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=PARTHIBAKANNAN&theme=tokyonight&hide_border=true&background=0D1117&ring=7C5CFF&fire=FF4B4B&currStreakLabel=1FC7C0" alt="GitHub Streak" width="100%" />
     </td>
   </tr>
 </table>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PARTHIBAKANNAN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1FC7C0&icon_color=7C5CFF&text_color=c9d1d9" alt="GitHub Stats" width="60%" />
-</div>
 
 ---
 
